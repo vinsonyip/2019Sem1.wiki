@@ -1,1 +1,1 @@
-Welcome to the 2019Sem1 wiki!
+# This Wiki is used to record my 2019 sem1 Computer Science courses
